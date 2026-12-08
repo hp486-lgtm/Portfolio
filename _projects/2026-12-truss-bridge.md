@@ -11,6 +11,13 @@ featured: true
 
 A 6-panel aluminum Pratt truss, 12 m long and 2.5 m high. The bridge has two identical trusses, and each carries 15 kN of the 30 kN load. Total bridge mass is 51.1 kg, the minimum factor of safety is 2.05 (with self-weight), and the midspan deflection is 13.3 mm.
 
+| Result | Value | Requirement |
+|---|---|---|
+| Span / height | 12 m / 2.5 m | 12 m / 2.0 to 3.0 m |
+| Minimum factor of safety (with self-weight) | 2.05 | 2.0 |
+| Midspan deflection | 13.3 mm | 25 mm |
+| Total bridge mass (two trusses) | 51.1 kg | minimize |
+
 ## Design Choices
 
 **Why a Pratt truss.** I chose the Pratt truss because it keeps the long diagonal members in tension, so they can be thinner. The members in compression are the top chord, the two end posts (AH and LG), and the short verticals CI and EK, and these are easier to protect from buckling. This was my starting point, and I compared materials later.
@@ -31,22 +38,18 @@ I recommend the 6-panel aluminum Pratt truss shown above. It has a total mass of
 
 ## Hand Calculations
 
-Truss type, geometry, free-body diagrams, and joint calculations:
+Click any page to see it full size.
 
-![Notebook page 1]({{ '/assets/images/truss-notes-1.jpg' | relative_url }})
+<div style="display:flex; flex-wrap:wrap; gap:12px;">
+  <a href="{{ '/assets/images/truss-notes-1.jpg' | relative_url }}"><img src="{{ '/assets/images/truss-notes-1.jpg' | relative_url }}" alt="Notebook page 1: truss type, geometry, loads, and free-body diagrams" style="width:220px;"></a>
+  <a href="{{ '/assets/images/truss-notes-2.jpg' | relative_url }}"><img src="{{ '/assets/images/truss-notes-2.jpg' | relative_url }}" alt="Notebook page 2: method of joints and minimum member sizes" style="width:220px;"></a>
+  <a href="{{ '/assets/images/truss-notes-3.jpg' | relative_url }}"><img src="{{ '/assets/images/truss-notes-3.jpg' | relative_url }}" alt="Notebook page 3: buckling check, tube selection, and self-weight" style="width:220px;"></a>
+  <a href="{{ '/assets/images/truss-notes-4.jpg' | relative_url }}"><img src="{{ '/assets/images/truss-notes-4.jpg' | relative_url }}" alt="Notebook page 4: deflection by the unit-load method" style="width:220px;"></a>
+  <a href="{{ '/assets/images/truss-notes-5.jpg' | relative_url }}"><img src="{{ '/assets/images/truss-notes-5.jpg' | relative_url }}" alt="Notebook page 5: factors of safety with self-weight" style="width:220px;"></a>
+</div>
 
-Method of joints and minimum member sizes:
-
-![Notebook page 2]({{ '/assets/images/truss-notes-2.jpg' | relative_url }})
-
-Buckling check, tube selection, and self-weight:
-
-![Notebook page 3]({{ '/assets/images/truss-notes-3.jpg' | relative_url }})
-
-Deflection with the unit-load method:
-
-![Notebook page 4]({{ '/assets/images/truss-notes-4.jpg' | relative_url }})
-
-Factors of safety with self-weight:
-
-![Notebook page 5]({{ '/assets/images/truss-notes-5.jpg' | relative_url }})
+1. Truss type, geometry, loads, and free-body diagrams
+2. Method of joints and minimum member sizes
+3. Buckling check, tube selection, and self-weight
+4. Deflection with the unit-load method
+5. Factors of safety with self-weight
