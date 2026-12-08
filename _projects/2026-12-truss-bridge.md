@@ -1,10 +1,15 @@
 ---
+layout: project
 title: Lightweight Pedestrian Truss Bridge
 description: Design of a 12 m aluminum Pratt truss footbridge with a minimum factor of safety of 2.05 and a midspan deflection of 13.3 mm.
-technologies: Statics, Method of Joints, Euler Buckling, Unit-Load Method
+technologies:
+  - Statics
+  - Method of Joints
+  - Euler Buckling
+  - Unit-Load Method
+featured: true
 image: /assets/images/truss-notes-6.jpg
 imagealt: Hand-drawn, color-coded dimensioned drawing of a six-panel Pratt truss, 12 m long and 2.5 m high
-featured: true
 ---
 
 ## Summary
